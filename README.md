@@ -1,7 +1,7 @@
 # 🏘️ Grama Suvidha Portal
 ### Digital Village Development Portal — Android App
 
-**Student:** Rahul Awati | USN: 2BL22CS135 | VTU | MindMatrix Igniters G5  
+**Student:** Rahul KR | USN: 1DT22IS117 | VTU | MindMatrix Explorers G1  
 **Domain:** Android App Development using GenAI  
 **Project:** #79 — Grama Suvidha Portal
 
@@ -177,9 +177,9 @@ The app ships with 5 real-world-style projects:
 
 ## 👨‍💻 Student Info
 
-- **Name:** Rahul Awati
-- **Email:** rahulawati476@gmail.com
-- **USN:** 2BL22CS135
+- **Name:** Rahul kr
+- **Email:** krrahul0518@gmail.com
+- **USN:** 1DT22IS117
 - **University:** VTU
-- **Batch:** Igniters G5
+- **Batch:** Explorers G1
 - **Domain:** Android App Development using GenAI
